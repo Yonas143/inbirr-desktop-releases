@@ -4,9 +4,11 @@ Official Inbirr desktop test packages. [Choose your download](https://inbirr.tec
 
 | Platform | Version | Package | Validation status |
 | --- | --- | --- | --- |
-| Windows x64 | 0.1.3 | Portable ZIP | Architecture and archive checked; target-device execution pending; unsigned |
-| Mac Apple Silicon | 0.1.3 | ZIP containing the app | Architecture, archive and ad-hoc signature checked; target-device execution pending; not notarized |
-| Mac Intel | 0.1.2 | ZIP containing the app | Previously run on the build Mac; ad-hoc signed and not notarized |
+| Windows x64 | 0.1.4 | Portable ZIP | Architecture and archive checked; target-device execution pending; unsigned |
+| Mac Apple Silicon | 0.1.4 | ZIP containing the app | Architecture, archive and ad-hoc signature checked; target-device execution pending; not notarized |
+| Mac Intel | 0.1.4 | ZIP containing the app | Fresh native GUI greeting, model catalog and billing checked on the build Mac; ad-hoc signed and not notarized |
+
+Version 0.1.4 displays backend model names and input/output prices. Use Account & settings → Reload available models to refresh the model menu after confirming a workspace-engine restart. Amazon Nova Lite remains the default. Existing accounts, credits and local history are retained; normal model usage is billed.
 
 Extract the whole Windows ZIP to a short local folder and open Inbirr Harness.exe. On Mac, extract the ZIP and move Inbirr Harness.app to Applications. OS security warnings may appear. These packages have no signed automatic updater.
 
